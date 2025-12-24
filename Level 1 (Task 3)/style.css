@@ -1,0 +1,71 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e5e7eb;
+  font-family: "Segoe UI";
+}
+
+.calculator {
+  width: 300px;
+  background: #e5e7eb;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 8px 8px 16px #c5c7cc, -8px -8px 16px #ffffff;
+}
+
+#display {
+  width: 100%;
+  height: 70px;
+  background: #e5e7eb;
+  border: none;
+  border-radius: 15px;
+  box-shadow: inset 5px 5px 10px #c5c7cc, inset -5px -5px 10px #ffffff;
+  font-size: 32px;
+  text-align: right;
+  /* padding: 15px; */
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+button {
+  height: 55px;
+  border: none;
+  border-radius: 12px;
+  background: #e5e7eb;
+  box-shadow: 5px 5px 10px #c5c7cc, -5px -5px 10px #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:active {
+  box-shadow: inset 5px 5px 10px #c5c7cc, inset -5px -5px 10px #ffffff;
+}
+
+.operator {
+  background: #111;
+  color: white;
+}
+
+.action {
+  background: #dc2626;
+  color: white;
+}
+
+.equal {
+  grid-row: span 2;
+  height: 124px;
+  background: #111;
+  color: white;
+}
+
+.zero {
+  grid-column: span 2;
+}
