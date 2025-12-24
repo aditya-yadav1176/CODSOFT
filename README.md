@@ -30,7 +30,7 @@ A modern and responsive **personal portfolio website** showcasing skills, projec
 - Fully responsive design
 
 🔗 **Live Demo**  
-👉 https://your-username.github.io/CODSOFT/Level%201%20(Task%201)/
+👉 https://aditya-yadav1176.github.io/CODSOFT/Level%201%20(Task%201)/
 
 📂 Folder: `Level 1 (Task 1)`
 
@@ -47,7 +47,7 @@ A professional **landing page for CODSOFT**, highlighting internships, features,
 - Responsive layout
 
 🔗 **Live Demo**  
-👉 https://your-username.github.io/CODSOFT/Level%201%20(Task%202)/
+👉 https://aditya-yadav1176.github.io/CODSOFT/Level%201%20(Task%202)/
 
 📂 Folder: `Level 1 (Task 2)`
 
@@ -64,7 +64,7 @@ A fully functional **calculator web app** with keyboard support and neumorphic U
 - Clean neumorphic UI
 
 🔗 **Live Demo**  
-👉 https://your-username.github.io/CODSOFT/Level%201%20(Task%203)/
+👉 https://aditya-yadav1176.github.io/CODSOFT/Level%201%20(Task%203)/
 
 📂 Folder: `Level 1 (Task 3)`
 
